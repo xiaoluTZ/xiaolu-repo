@@ -1,0 +1,13 @@
+{
+  "class": "FeaturedBannersView",
+  "itemSize": "{400, 255}",
+  "itemCornerRadius": 12,
+  "banners": [
+    {
+      "url": "https://xiaoluTZ.github.io/xiaolu-repo/banner-1797427119652.jpg",
+      "title": "",
+      "hideShadow": true,
+      "displayText": false
+    }
+  ]
+}
