@@ -1,0 +1,19 @@
+Package: com.evgeniy558.controlcenter18
+Architecture: iphoneos-arm64e
+Version: 3.0-beta-5
+Section: Tweaks
+Maintainer: evgeniy558
+Installed-Size: 11399
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader
+Filename: debs/ControlCenter18_汉化版_1_1.deb
+Size: 2036308
+MD5sum: d4c0d6c9b8d72bbd1e70858f17969db2
+SHA1: 1a74cf9669ac5a7b581a1c54deeac60100268770
+SHA256: 7be37ac0f5a9a6ed05e8e10d59f2ce5ee8e7e4fd403b6c6bfc8770ba9bf55e15
+SHA512: e8e264bd89f0b326e36ebf4bdb740c18f0e47238baaf4b1457aea0f8a46f6ff20bc3bc610005b49b9806b3e512d227424acaad70a913fed49db8723de30708eb
+Description: 仿ios18控制中心 精简版并添加修改背景图片
+Name: ControlCenter18
+Author: big boy
+icon: https://huayuarc.github.io/icon/controlcenter18.png
+SileoDepiction: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/Depiction/depiction.json
+

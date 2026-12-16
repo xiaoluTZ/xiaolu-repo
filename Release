@@ -9,8 +9,8 @@ Description: xiaolu
 Support: https://xiaoluTZ.github.io/xiaolu-repo/
 Icon: https://xiaoluTZ.github.io/xiaolu-repo/CydiaIcon.png
 MD5Sum:
- d41d8cd98f00b204e9800998ecf8427e  0 Packages
- 96d4cae6a1f591dfb9b68b654c40e531  29 Packages.gz
+ ba3adc39e2286ce21871ebcbd56bf656  873 Packages
+ 27c8e012089f842458af2491f4b16468  649 Packages.gz
 SHA256:
- e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  0 Packages
- 36416ae354a0f2e9af1205dd78308e95a4c5bbdd06c6678fb6d3e2bc0e09e2a7  29 Packages.gz
+ d8db98abc5cd96829420452e0cf48474babcc3b350040111f2d8194a3d1528ec  873 Packages
+ 411c88462c6c5d3035d312256f8bd0050ca2ee2d738c9188b9ff4c747e0e0e6e  649 Packages.gz
