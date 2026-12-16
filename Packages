@@ -17,22 +17,6 @@ Author: big boy
 icon: https://huayuarc.github.io/icon/controlcenter18.png
 SileoDepiction: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/Depiction/depiction.json
 
-Package: com.local.swiftgram-no-update
-Architecture: iphoneos-arm64e
-Version: 1.0.1~roothide1
-Section: Tweaks
-Maintainer: Local
-Depends: mobilesubstrate
-Filename: debs/SwiftgramNoUpdate-1.0.1.deb
-Size: 3512
-MD5sum: 295eaab27a746ebfd951bd6048f547b0
-SHA1: 31e52eb2636a2d795270282f3017e64ad33534cd
-SHA256: 69ef782f04b300f5d7fa8b7dac25fac0039b6d943c6176b556156371a2f085ca
-SHA512: 2e6f1ed75555c8cba51e5717e64d74e1c4506c92048bedfcc5b262ed689f4ca996563e5eecfdd80f0ef369038c544633b82b7d78e2c462cfea190897b7988ba2
-Description: Filter Swiftgram SG_URL update announcements.
-Name: Swiftgram No Update Prompt (RootHide)
-Author: Local
-
 Package: com.axs.appdata
 Architecture: iphoneos-arm64
 Version: 5.2.0-107
