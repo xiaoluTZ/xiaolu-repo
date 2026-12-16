@@ -11,5 +11,9 @@
     "name": "CPU 状态栏",
     "desc": "",
     "keyType": "package"
+  },
+  "com.axs.cpuview_1.0.1_iphoneos-arm64.deb": {
+    "name": "CPU 状态栏",
+    "desc": ""
   }
 }
