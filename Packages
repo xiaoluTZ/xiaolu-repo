@@ -114,7 +114,7 @@ Description: 一个强大的 iOS 温控管理插件，接管系统温控决策�
  * 七、刷新率管理
  * 1. 支持 10 / 30 / 60 / 80 / 120Hz 优选帧率、全局注入及应用排除；
  * 2. 提供系统调试 HUD 与 120fps 系统录屏支持，实际效果受设备和系统限制。
-Name: CPU Free
+Name: CPU 状态栏
 Author: Axs<qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/cpufree.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/cpufree/js.json
