@@ -255,3 +255,90 @@ Author: Axs
 Icon: https://axs66.github.io/pro/icon/lockplayer.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/lockplayer/js.json
 
+Package: com.axs.snapper4
+Architecture: iphoneos-arm64
+Version: 5.2.0-67
+Section: Axs-Tweaks
+Maintainer: Axs <qiaozhini000@163.com>
+Installed-Size: 1712
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.jontelang.snapper3, com.susudear.stayshot,  com.axs.snapper3tag,  com.iosdump.shellx
+Filename: debs/com.axs.snapper4_5.2.0-67_iphoneos-arm64.deb
+Size: 409876
+MD5sum: 5e721e0549559fa1292534cf2ab2489d
+SHA1: a7cc651ada402710e27392eb765c660e0851ccbb
+SHA256: ebaba5aedec3505ef413d4435b5f69a4469268eabed6e3843ceca9de97e9c61a
+SHA512: 083980685e4d575300ed0ee09d39915faabee7481f6949a6421e6cbbadaece543fb31020784ec1e559d2555d0ab54cd4441d97d7e1e4390b8ebdd3d220298532
+Description: 这是一款截图工具。
+ * 一、基本设置
+ * 1、移动标记：开启后标注内容可拖动调整位置；
+ * 2、功能开关与排序：设置面板内可开关并拖拽排序全部功能。
+ * 二、触发方式
+ * 1、音量增+电源键=：可选系统截图或插件截图；
+ * 2、长按音量减→插件截图：开启后长按音量减约 0.2 秒调出冻结模式。
+ * 三、截图设置
+ * 1、截图仅复制：截图后仅复制到剪贴板；
+ * 2、长截图方式：滚动拼接 / 一镜到底，智能帧匹配自动拼接；
+ * 四、AI 服务（识别与翻译）
+ * 1、Sileo：Sileo 描述页长按翻译纯文本，翻译方式可选百度翻译或 AI 翻译；
+ * 2、AI 互译与问答：中英文互译与中文问答，支持自定义提示词与 AI 对话模式，半屏浮层展示；
+ * 3、文字识别 (OCR)：模型识别截图文字，半屏浮层展示、涂抹选择、一键复制；
+ * 4、百度翻译：自动检测语言双向翻译（中文↔外语），支持图片翻译 / 文本翻译双通道。
+ * 五、扩展功能
+ * 1、截图标记：颜色/箭头/自由画线/文字/矩形/圆形/高亮/马赛克/撤回/删除/保存/复制；
+ * 2、URL 触发：支持手势插件通过 prefs:root=snapper4_freeze（冻结）/ prefs:root=snapper4_long（长截图）系统深链触发。
+Name: Snapper 4
+Author: Axs <qiaozhini000@163.com>
+Icon: https://axs66.github.io/pro/icon/snapper.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
+
+Package: com.axs.touchtrail
+Architecture: iphoneos-arm64
+Version: 5.2.0-64
+Section: Axs-Tweaks
+Maintainer: Axs
+Installed-Size: 432
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.axs.touchtrail_5.2.0-64_iphoneos-arm64.deb
+Size: 39484
+MD5sum: b21f5da4498d0839c7be2325047fbba5
+SHA1: 53f767c9995a7c6a74cb54b7e037c441f3fa8b8a
+SHA256: 7161daf47e9512d32f7d7eadfae35ed176a95f9c83774d28e216b6503d613737
+SHA512: ad05968a1ee437fc1a5b5f9f842e4a1cf32c23a261f4f84e341b3b971a6478ce2db59513df5f50c06a44f1e2ed8c7a3b40627c336c61b4fcd4828d5683c8ebfe
+Description: 全局触摸轨迹显示插件：在屏幕任意位置触摸时，实时显示手指触点和拖尾残影动画。
+ * 1.适配录屏、演示、教程录制等场景，可设置仅录屏时显示。
+ * 2.支持多指模式，参数可调（大小、透明度、动画时长等）。
+ * 3.支持三种触点样式（颜色/图片/表情）。
+Name: TouchTrail
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/touchtrail.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/touchtrail/js.json
+
+Package: com.axs.tweakshub
+Architecture: iphoneos-arm64
+Version: 5.2.0-103
+Section: Axs-Tweaks
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 796
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.nightwind.onesettings, com.creaturecoding.shuffle, com.sop.settingsrevamp, com.hk.settingsrevamp, com.dao.settingsrevamp, byg.iosios.net.settingsrevamp
+Filename: debs/com.axs.tweakshub_5.2.0-103_iphoneos-arm64.deb
+Size: 92294
+MD5sum: aa575d85684377af6740b148a9e50beb
+SHA1: 77a46ae3f385f8739f20e8a48729b2dfdd258b8d
+SHA256: 8f4e54aa9761ae4660cdbf8f3d4bc0cc9d693bd281f4c82394ce2c9e0b4b6aba
+SHA512: 59113626e7eeb8860a327861e732fce1aa3103bc116f5ae425b2cfd6527cf05751266c969b111a487f6fcad08dd08d5bcd3c129181e16d522f306ef8f5b31fa1
+Description: 集中收纳统一管理越狱插件与第三方 App 设置，支持插件自定义名称和图标。
+ * 设置首页同组并排两个入口：越狱插件 + 应用软件
+ * 自动隐藏其他插件的首页独立入口，整组收纳系统第三方 App 设置
+ * 越狱插件面板递归聚合所有已装插件设置
+ * 应用软件面板收录第三方 App 设置入口（点击仍进原生设置页）
+ * 支持 Prefs:root=TWEAKS_CELL / TWEAKS_APPS_CELL 深链直达
+ * 「附加功能」新增屏蔽部件与维修记录（隐藏非原装电池、维修记录相关提示行）
+ * 「附加功能」新增屏蔽系统更新提示（隐藏设置首页「现有 iOS xx 可用」行）
+ * 「附加功能」新增自定义插件名称与图标，图标放进 /var/mobile/Axs/TweaksHub/ 即可用
+Name: TweaksHub
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/tweakshub.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/tweakshub/js.json
+
