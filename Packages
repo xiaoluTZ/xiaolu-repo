@@ -359,3 +359,45 @@ Name: 耗电发热排行榜
 Author: jumping8
 Icon: file:///var/jb/Library/PreferenceBundles/com.jumping.thermaldetect.bundle/Icon.png
 
+Package: com.xybp888.callassist16.dopamine.roothide
+Architecture: iphoneos-arm64e
+Version: 3.7.4
+Priority: optional
+Section: Tweaks
+Maintainer: xybp888
+Depends: firmware (>= 16.0), preferenceloader, com.opa334.libsandy
+Conflicts:
+Replaces:
+Filename: debs/com.xybp888.callassist16.dopamine.roothide_3.7.4_iphoneos-arm64e.deb
+Size: 3698574
+MD5sum: fcfaec36023d7da17dc4903c306be224
+SHA1: 38aba64ca703c286acbf51dd9417c1821b58f768
+SHA256: ed5ec2bbd2376b8ab5a4fdd29500cd1dcc879eb4cb492972d0f12ef74f83da0a
+SHA512: f86167935e77f7599fe7d982ca497264289d17217b1351cd9f53babacf0de304a4e9f9152a2b2de9ed1a8afcf405d6e6eda8644084cf970cd45e4306d221ef17
+Homepage:
+Description: 电话助手授权版本,通话录音,通话记录合并,T9双卡选卡拨号键盘,短信双卡选卡,来去电归属地,黑名单,骚扰拦截,状态栏图标替换,时间格式修改,常用小功能等强大插件
+Name: 电话助手iOS16-正式版(Roothide)
+Author: xybp888
+dev: xybp888
+
+Package: com.xybp888.callassist16.dopamine
+Architecture: iphoneos-arm64
+Version: 3.7.4
+Priority: optional
+Section: Tweaks
+Maintainer: xybp888
+Depends: firmware (>= 16.0), preferenceloader, com.opa334.libsandy
+Conflicts:
+Replaces:
+Filename: debs/com.xybp888.callassist16.dopamine_3.7.4_iphoneos-arm64.deb
+Size: 3716652
+MD5sum: 0c88a5cb12f43f0f7ea870e672650a14
+SHA1: 645aaf0f7e3da62f79046c185c347c42fb52533f
+SHA256: 066de582c412a39092ef6fecbeeda2f556c6175317b8b35ea9b9e6e067a44d16
+SHA512: bdbcf06bb9d60017b4b02d878245ed5cb3eb86200c83e1f267a856fe75cb149852f56ff07e6b6dc4af51d1fb4735eea53aa926422365e2ab202a52d7fe125506
+Homepage:
+Description: 电话助手授权版本,通话录音,通话记录合并,T9双卡选卡拨号键盘,短信双卡选卡,来去电归属地,黑名单,骚扰拦截,状态栏图标替换,时间格式修改,常用小功能等强大插件
+Name: 电话助手iOS16-正式版(Rootless)
+Author: xybp888
+dev: xybp888
+
