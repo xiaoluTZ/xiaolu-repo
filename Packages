@@ -33,3 +33,225 @@ Description: Filter Swiftgram SG_URL update announcements.
 Name: Swiftgram No Update Prompt (RootHide)
 Author: Local
 
+Package: com.axs.appdata
+Architecture: iphoneos-arm64
+Version: 5.2.0-107
+Section: Axs-Tweaks
+Maintainer: Axs
+Installed-Size: 1088
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
+Filename: debs/com.axs.appdata_5.2.0-107_iphoneos-arm64.deb
+Size: 175290
+MD5sum: c28eb2de5b6f2044fd3002586b9e7114
+SHA1: 91a7f362728ded45411df79ed315d7bb832c086e
+SHA256: 921c5f87e10db9d6cc9c9c105df0cdbbfa038ca7e73ec5ee8a9daa12ca9f0ee5
+SHA512: 28fc77e4771f0e0fb79114736acd175c2a0d48e600eb1feee4330a27a148d7a9e64bb406945fe078a64a13bf54c5ea32f78c31a995c4766fde0266795de0d019
+Description: 从主屏幕查看和管理应用数据，持续扩展附加功能中，目前包含：应用静音、120Hz、真后台、CPU、FPS等。
+Name: AppData
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/appdata.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/appdata/js.json
+
+Package: com.axs.axon
+Architecture: iphoneos-arm64
+Version: 5.2.0-61
+Section: Axs-Tweaks
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 588
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Conflicts: io.ominousness.stackxi, com.thomasfinch.priorityhub, com.ioscreatix.intelixbeta, com.ioscreatix.intelix, com.spiritoflogic.ncunify, com.spiritoflogic.unifyx, com.hidan.nclink10, org.coolstar.ventana-modern, org.coolstar.ventana, org.s1ris.spinxi
+Filename: debs/com.axs.axon_5.2.0-61_iphoneos-arm64.deb
+Size: 70404
+MD5sum: 4bde7ef5432145a6b82db33fbb3a01a7
+SHA1: f1e51b577e04c7ecc6a3db8051ff9cb4e9428e21
+SHA256: 2c3c40a6ecd5cccbf6490aec85933fdd26410758e84707fb6cb8aedb471824e2
+SHA512: 84d0b1b2a19d37f63e13693f28875aa6e53cacff7cd2c9c20b9a2d214fef8cd9a92fc0a5234fdb3288ff2f85b84f7284cfc1093a3f0026ef1b1b97f3d8ed2d26
+Description: Priority Hub for iOS 16 - 将锁屏通知按应用智能分组。
+ * 1.按应用分组管理通知，一目了然
+ * 2.支持水平/垂直布局、多种图标样式
+ * 3.触觉反馈、深色模式、角标数量显示
+ * 4.按时间/应用名/通知数量排序
+ * 5.自定义间距、对齐方式、位置
+Name: Axon
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/axon.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/axon/js.json
+
+Package: com.axs.clean
+Architecture: iphoneos-arm64
+Version: 5.2.0-14
+Section: Axs-Tweaks
+Maintainer: Axs & kanuo
+Installed-Size: 356
+Depends: firmware (>= 15.0)
+Filename: debs/com.axs.clean_5.2.0-14_iphoneos-arm64.deb
+Size: 54426
+MD5sum: db72cafd4d9907082b37e7ff7ab70571
+SHA1: 2430887dce89ca6754566215449081a1e136f36b
+SHA256: 9a5ca48a9a9a6e3423ab54aef9ffe83a44201007aa7fc5c25e0b3663336417d8
+SHA512: 05f542d35c511f66f1400e7b68a0358e1a18a089d8ab138b045558c26af5e3eb39ee5c1041def18fe18657be36ceca182cca3ed42ad50625828dde3a73b15680
+Description: 这是一款系统快速清理缓存工具，如果遇见清理失败的请去https://axs66.github.io/pro 越狱源长按“获取”选择V5.2.0-12版本安装，执行清理一次之后，再更新新版本。
+Name: AxsClean
+Author: Axs & kanuo
+Icon: https://axs66.github.io/pro/icon/clean.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/clean/js.json
+
+Package: com.axs.cpufree
+Architecture: iphoneos-arm64
+Version: 5.2.0-72
+Section: Axs-Tweaks
+Maintainer: Axs<qiaozhani000@163.com>
+Installed-Size: 1492
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/com.axs.cpufree_5.2.0-72_iphoneos-arm64.deb
+Size: 117642
+MD5sum: aefd8477d9f2d2430e11e09f3316c5d6
+SHA1: 24b4f9eb3f054fc040ea65605a79c61a11252523
+SHA256: 4375c912e981c2c0aea2fbab01980503b69737c96dde209b5d1237d37d94f637
+SHA512: c4cfe9d0c9b3d4590f9817a8fa01ab1702069c1ec8f87348c6dc329899a4ba8a343092c96dc19143d76db7df1d23625025864638723e530df93476a83b35af07
+Description: 一个强大的 iOS 温控管理插件，接管系统温控决策，让 iPhone 发热时不再被强行降频、降亮度。
+ * 一、双防护层拦截
+ * 1. IOKit 层：拦截传感器温度读取、降频指令、限频属性写入和高温广播，从源头掐断降频动作；
+ * 2. ObjC 层：钩住内部决策类，阻止决策树评估、软化控制力度、改写热配置表，并把热状态重置为正常。
+ * 二、双功率模式
+ * 1. 防温控：减少降频、防止降亮度，重载场景尽量维持满血频率；
+ * 2. 低功耗：限制 CPU 最高 2016MHz，不抬高待机频率，兼顾省电与性能。
+ * 三、独立开关
+ * 1. CPU 防降频、屏幕防降亮度、屏蔽高温提醒（含设置内的散热建议）均可单独开关；
+ * 2. 保留 70°C 安全阀：温度超过 70°C 或读温失败时自动放行系统保护，防止异常发热与黑屏。
+ * 四、控制中心模块
+ * 1. 功率模式切换：一键在「防温控 / 低功耗」之间切换；
+ * 2. CPU实时频率：显示大核最大驻留档位（实际工作频率），低功耗模式下不超过上限 2016MHz。
+ * 五、状态栏显示
+ * 1. 状态栏显示大核实时频率 + 整机 CPU 占用率（形如 3468MHz 42%），文字颜色跟随状态栏；
+ * 2. 位置可用面板的「水平 / 垂直偏移」微调，避开其它状态栏插件。
+ * 六、机型适配
+ * 1. 内置 A11–A17 Pro 大核上限表（2390 / 2490 / 2650 / 3090 / 3230 / 3468 / 3780MHz），按机型自动匹配上限。
+ * 七、刷新率管理
+ * 1. 支持 10 / 30 / 60 / 80 / 120Hz 优选帧率、全局注入及应用排除；
+ * 2. 提供系统调试 HUD 与 120fps 系统录屏支持，实际效果受设备和系统限制。
+Name: CPU Free
+Author: Axs<qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/cpufree.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/cpufree/js.json
+
+Package: com.axs.duostatus
+Architecture: iphoneos-arm64
+Version: 5.2.0-119
+Section: Axs-Tweaks
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 552
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.axs.duostatus_5.2.0-119_iphoneos-arm64.deb
+Size: 67248
+MD5sum: 8fcf2dbd8eb670937fa25853132c28ba
+SHA1: e743a1e41a2fe28c9c7b0a3dcd3ec1ca73fd6588
+SHA256: 97977ac6a3d2396f0a35997bcc8862c93abda3795efe8f0de36b610f72aa28d1
+SHA512: 18d82cd6e8b18884b9d776ea329a5d30617962c0ab3b2f2373ad2aebd3ab4995f1eccac86a486ebf57c7556b2234ff1229210c67bef9b917a4eb3a1d9084e524
+Description: 状态栏信号/网络/电量三合一圆环图标。
+ * 1.圆环=电量、底部圆点=信号、环内=WiFi 或 5G/4G 制式
+ * 2.全部取自系统真实数据，实时刷新
+ * 3.点按图标可展开系统原生图标，保持 2 秒后自动收回
+ * 4.支持自定义元素的尺寸/位移/线宽/配色等参数，改动即时生效
+ * 5. 支持ios15.0~17.3.1系统
+ * 6. 兼容电话助手
+Name: DuoStatus
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/duostatus.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/duostatus/js.json
+
+Package: com.axs.ios16dao
+Architecture: iphoneos-arm64
+Version: 5.2.0-244
+Section: Axs-Tweaks
+Maintainer: Axs
+Installed-Size: 704
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist
+Filename: debs/com.axs.ios16dao_5.2.0-244_iphoneos-arm64.deb
+Size: 123892
+MD5sum: 17f0b87eff49517833396f2fa10a1903
+SHA1: 04ede7ffbe6875dbbd209f92d49fd696b0437170
+SHA256: b72db26bc9e0820c48ee1be58482759adfb163b9c5655089e506e7d5a88acf71
+SHA512: 098e7a70414dfa8f12a191ccecd3cd99c4522b1daaa78ea8a0927a79fc86fdd8cec821ef0bd93b9a2b5cb5b5411e0e5803de21fc46baed9f834fb2b1ab71dbd9
+Description: 一款市面上最优秀、功能最完整、最稳定的灵动岛插件。付费插件，150缘，授权校验联系:VCR66T
+ * 1. 动态岛自定义背景，支持 PNG/JPG/GIF/MP4。
+ * 2. 录屏的时候，可以隐藏原生岛黑色区域，让效果更美观。
+ * 3. 内置纯代码灵动光圈（如彩虹环、彩虹流星、舞台灯、跑马灯、纯色线框）、漂亮的七彩随机光圈阴影等特效。
+ * 4. 灵动岛左右两侧自定义png图片帧率动画（如写轮眼、跳舞等玩法）。
+ * 5. 本插件无需任何依赖、支持手势录屏触发，已经达到极致水平。
+Name: ios16~17动态岛
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/dynamicnotland.png
+SileoDepiction: https://axs66.github.io/pro/sileodepiction/ios16dao/js.json
+
+Package: com.axs.ipslog
+Architecture: iphoneos-arm64e
+Version: 5.2.0-31
+Section: Axs-Tweaks
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 512
+Depends: preferenceloader
+Filename: debs/com.axs.ipslog_5.2.0-31_iphoneos-arm64e.deb
+Size: 87864
+MD5sum: 127031f60618f90c275312aad0899841
+SHA1: 80a1684c6c34a57438d39a03a62b3b1558be6836
+SHA256: 3ce1c25f9a5dcb8eb3e3b2d5ede15a5af641638f8871b053018c7d504000aa18
+SHA512: a9116d38f9c13cd6c8df4b189f477223df5ad92ae736302393145d54a00d96c79d15a3469cf2def4a745bdd0a3730a4c07bc14059577cdd309c44cfd70e198c3
+Description: 设置内一键查看与分析设备上的 .ips 崩溃日志，快速定位崩溃原因。
+ * 崩溃日志查看器：按进程聚合、按时间倒序、关键字搜索、可筛选分类、可一键清空日志
+ * 解析异常类型 / 异常码 / 触发线程 / 崩溃堆栈 / 二进制映像
+ * 支持查看完整原文、复制任意字段、分享导出、删除单条与清空
+Name: IPSLog
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/ips.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/ipslog/js.json
+
+Package: com.axs.keyboardtools
+Architecture: iphoneos-arm64
+Version: 5.2.0-206
+Section: Axs-Tweaks
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 1448
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.axs.colorfulkeyboard
+Filename: debs/com.axs.keyboardtools_5.2.0-206_iphoneos-arm64.deb
+Size: 271072
+MD5sum: 6363b7ea2ff0e159c7909ac8ab277e3f
+SHA1: 95341447f076d44cde423d319a7dab494088f03f
+SHA256: d4c4361998e2bc8b9665b5498bf333c0ebd23ac6b82308c0f8032676bcb00d02
+SHA512: e8bd5a0dc2ff0adaaa311e17e4b26c9a4bb79a63f1c3dbc2be99090268c4e3cfda05266a53e977f796ec9b687d08dd9acbe4d0c642d20d5a25a38b89c1c1b98b
+Description: 键盘文本编辑工具栏（可置于键盘上方或键盘下方，复制/粘贴/剪切/撤销/全选等快捷操作）+ 炫彩键盘（点击光效、键盘背景配色、候选词变色）。
+ * 1. 工具栏动作：全选、复制、粘贴、剪贴板、剪切、撤销、清空、光标左移、光标右移、换行、收起键盘
+ * 2. 工具栏位置：键盘上方或键盘下方
+ * 3. 每个按钮的点击与四个滑动方向可各自绑定动作，动作显示名可自定义，改动立即生效、无需注销
+ * 4. 键盘外观：点击光效、候选词变色；键盘背景色分浅色/深色设置，点行用系统取色器选色（可调透明度）
+ * 5. 剪贴板需要安装 Clipboard 插件，才能调出面板
+Name: KeyboardTools
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/keyboardtools.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardtools/js.json
+
+Package: com.axs.lockplayer
+Architecture: iphoneos-arm64
+Version: 5.2.0-12
+Section: Axs-Tweaks
+Maintainer: Axs
+Installed-Size: 668
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.axs.lockplayer_5.2.0-12_iphoneos-arm64.deb
+Size: 115130
+MD5sum: 12447edeb099ea58a4ae042c295c0de4
+SHA1: 5ac7dbfc8daf2a350fdf61517ab867a1ff619e99
+SHA256: 81e5e51dbeadbd8996288069ba32657e64c6f8cf2e4780c9e87e5a634f0c1f81
+SHA512: efc3862910fd3d583526bb425bc0e785a35467fd7ccc09a911b22cc54ba60cc997de2e8e4c189ec6be514420d2eff5cad746e4334bea7abb67cc6e2b9eb33a40
+Description: lockplayer锁屏播放器，功能介绍：
+	  *  1.点击专辑封面：跳转到当前播放 App
+	  *  2.背景中部点击：播放/暂停
+	  *  3.向左滑：上一曲；向右滑：下一曲
+	  *  4.安装本插件后：原生锁屏播放器自动隐藏，仅显示 LockPlayer 面板
+	  *  5.进度条：支持拖动定位，松手后自动更新播放进度
+Name: LockPlayer
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/lockplayer.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/lockplayer/js.json
+
