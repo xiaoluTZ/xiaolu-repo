@@ -1,0 +1,24 @@
+{
+  "name": "Minis Repo",
+  "base_url": "https://xiaolutz.github.io/xiaolu-repo",
+  "packages": [
+    {
+      "id": "com.minis.huyanosplash",
+      "name": "HuyaNoSplash",
+      "version": "0.4.0~experiment1",
+      "architecture": "iphoneos-arm64e",
+      "filename": "com.minis.huyanosplash_0.4.0~experiment1_iphoneos-arm64e.deb",
+      "sha256": "ac31d71f019368273c0caca95024de9567fc2ff7a9de3cc2b628ace33dd91c5d",
+      "note": "适用于虎牙 13.6.0，RootHide 环境。\n保留开屏广告拦截、隐藏视频标签、首页目标大卡过滤，新增上下滑切房广告拦截。用户已反馈目标功能有效。\n注意：0.4.0~experiment1 仍为实验版，不等于全站去广告。直播间右下角白色拼多多悬浮卡未处理；不保证长期刷新、播放及全部广告来源。"
+    },
+    {
+      "id": "com.local.swiftgram-no-update",
+      "name": "Swiftgram No Update Prompt (RootHide)",
+      "version": "1.0.1~roothide1",
+      "architecture": "iphoneos-arm64e",
+      "filename": "com.local.swiftgram-no-update_1.0.1~roothide1_iphoneos-arm64e.deb",
+      "sha256": "69ef782f04b300f5d7fa8b7dac25fac0039b6d943c6176b556156371a2f085ca",
+      "note": "适用于 Swiftgram 12.3.3，RootHide 环境。\n屏蔽聊天列表顶部更新提示卡片；用户已反馈安装、注入和屏蔽正常。\n不修改 Swiftgram 应用本体，不阻止 App Store 手动更新。"
+    }
+  ]
+}

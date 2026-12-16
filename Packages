@@ -1,0 +1,32 @@
+Package: com.minis.huyanosplash
+Name: HuyaNoSplash
+Version: 0.4.0~experiment1
+Architecture: iphoneos-arm64e
+Description: Huya 13.6.0 live-swipe ad eligibility experiment; retains 0.3.1 homepage, splash and Video-tab features. Does not fix in-room overlays. RootHide metadata, actual Mach-O arm64.
+Maintainer: Minis
+Author: Minis
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Filename: com.minis.huyanosplash_0.4.0~experiment1_iphoneos-arm64e.deb
+Size: 4444
+MD5sum: bbeaa8cc8a0e5be071ab5b3b39b322ac
+SHA1: 36910954b6fd69a7c1ea38d7418a711a147d4e56
+SHA256: ac31d71f019368273c0caca95024de9567fc2ff7a9de3cc2b628ace33dd91c5d
+SHA512: 62db0fc2dc929569e7bbf006c3d523e96745904d9230330e8997cf6e5c29793cfef1c8218664a9cc2aece20c49e0ffc60733a17684048ea658fe8a40611615f9
+
+Package: com.local.swiftgram-no-update
+Name: Swiftgram No Update Prompt (RootHide)
+Version: 1.0.1~roothide1
+Architecture: iphoneos-arm64e
+Description: Filter Swiftgram SG_URL update announcements.
+Maintainer: Local
+Author: Local
+Section: Tweaks
+Depends: mobilesubstrate
+Filename: com.local.swiftgram-no-update_1.0.1~roothide1_iphoneos-arm64e.deb
+Size: 3512
+MD5sum: 295eaab27a746ebfd951bd6048f547b0
+SHA1: 31e52eb2636a2d795270282f3017e64ad33534cd
+SHA256: 69ef782f04b300f5d7fa8b7dac25fac0039b6d943c6176b556156371a2f085ca
+SHA512: 2e6f1ed75555c8cba51e5717e64d74e1c4506c92048bedfcc5b262ed689f4ca996563e5eecfdd80f0ef369038c544633b82b7d78e2c462cfea190897b7988ba2
+
