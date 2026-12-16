@@ -276,25 +276,6 @@ Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
 
-Package: com.Axs.sneakycam
-Architecture: iphoneos-arm64e
-Version: 2.2.5.2
-Section: Tweaks
-Maintainer: Axs
-Installed-Size: 1424
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: debs/com.axs.sneakycam_2.2.5.2_iphoneos-arm64e.deb
-Size: 124740
-MD5sum: 8fe789f4b2f250dde98cd0fc28cd5d4a
-SHA1: 0de00d91afb7f2ea46771cf8ee332bbbd802d935
-SHA256: 9aa0ff7f00787d4645056a4c5b896d91d5a4f9d7098e5b43bbbca8682d9d9738
-SHA512: ca2dff7f9008ebc33e9973ebd18132f055daf9cb6ac5c483b7307a2916ca9cf838b2dc3e950fd7d60b5ed9063bcf8d714b7314cf2a64f681d41d8b387b287cc8
-Description: 适配roothide
-Name: com.xiaolu.sneakycam_2.2.5.2_iphoneos-arm64e
-Author: Spark
-Icon: https://axs66.github.io/pro/icon/camera.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/sneakycam/js.json
-
 Package: com.axs.touchtrail
 Architecture: iphoneos-arm64
 Version: 5.2.0-64
