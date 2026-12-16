@@ -6,5 +6,10 @@
   "com.axs.sneakycam_2.2.5.2_iphoneos-arm64e_compact.deb": {
     "name": "sneakycam隐私相机",
     "desc": ""
+  },
+  "pkg:com.axs.cpufree": {
+    "name": "CPU 状态栏",
+    "desc": "",
+    "keyType": "package"
   }
 }
