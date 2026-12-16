@@ -401,3 +401,20 @@ Name: 电话助手iOS16-正式版(Rootless)
 Author: xybp888
 dev: xybp888
 
+Package: com.xybp888.perfectdynamiclsland.roothide
+Architecture: iphoneos-arm64e
+Version: 1.4.0
+Priority: optional
+Section: Tweaks
+Maintainer: xybp888
+Depends: firmware (>= 16.0), mobilesubstrate
+Filename: debs/com.xybp888.perfectdynamiclsland.roothide_1.4.0_iphoneos-arm64e.deb
+Size: 922272
+MD5sum: adca7c226aeb5cdf107d7019120b4d91
+SHA1: 8ef0ed8aa0c71ff5633cbd0595b6320b5f4b5a33
+SHA256: dc138994107fcf248382ac6ed40d66dff5bf8fca33557a21a3871b0b68914576
+SHA512: 743f3ecf6676010ae2110f75a72153f6562342b1d3ca4334eeddf66b2f95f508e8b03191fb2c6c806ed54cdac8f27dd61d313f43dd76ce9bc7f31b580806c5d3
+Description: 完美的使用原生灵动岛展示系统通知等...
+Name: 灵动通知iOS16-正式版(RootHide)
+Author: xybp888
+
