@@ -80,6 +80,21 @@ Author: Axs & kanuo
 Icon: https://axs66.github.io/pro/icon/clean.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/clean/js.json
 
+Package: com.axs.cpuview
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Section: Tweaks
+Maintainer: Axs<qiaozhani000@163.com>
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.axs.cpuview_1.0.1_iphoneos-arm64.deb
+Size: 56248
+MD5sum: ba2ee1d4e26ca4bc664d022c382e2cd1
+SHA1: 913d077a8ee68b4610b0aa101760ea8209625fe6
+SHA256: a6b3592afc26528bdf99125486a9c80873070bf3ce21594af634f1b19d87674c
+SHA512: a695d5871841302de6b5d1f12274c7028a6c3040f68261130490829d2306091d7f26350e218447c833551388dca47804bd9180f559738299149eb6cf1aa53099
+Description: 独立状态栏 CPU 频率与占用显示
+Name: CPU 状态栏
+
 Package: com.axs.duostatus
 Architecture: iphoneos-arm64
 Version: 5.2.0-119
