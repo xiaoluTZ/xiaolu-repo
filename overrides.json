@@ -17,8 +17,8 @@
     "desc": ""
   },
   "pkg:com.doimty.insulation": {
-    "name": "CPU 温控",
-    "desc": "一、解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式 二、状态栏显示 * 1. 状态栏显示大核实时频率 + 整机 CPU 占用率（形如 3468MHz 42%），文字颜色跟随状态栏； * 2. 位置可用面板的「水平 / 垂直偏移」微调，避开其它状态栏插件。",
+    "name": "CPU温控",
+    "desc": "",
     "keyType": "package"
   }
 }
