@@ -378,6 +378,29 @@ Description: Filza解锁全部功能，请在官方源安装Filza。Netskao新�
 Name: Filza Crack(RootHide)
 Author: Netskao
 
+Package: com.doimty.insulation
+Architecture: iphoneos-arm64e
+Version: 1.0.0+cpuview11
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 2003
+Provides: com.be-huge.insulation, com.axs.cpuview
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Recommends: com.opa334.ccsupport
+Conflicts: com.be-huge.insulation, com.axs.cpuview
+Replaces: com.be-huge.insulation, com.axs.cpuview
+Filename: debs/com.doimty.insulation_1.0.0_cpuview11_iphoneos-arm64e.deb
+Size: 165174
+MD5sum: 8ef7b6c649b6835267173e6f106c455b
+SHA1: 070930ee008c011e63c0443fe2d464a23187e221
+SHA256: cfbc81052546c4c4915ad95ab92f09f0566bc1fd9689b068a7e3a98141e9b2dc
+SHA512: f71f1f7da8222fa79f26808c44c3aa75c17f2efd39ad78b3224f10b87910667196337fbd348c2ec2c0fe6ab4cb140545e0859d9d31d7e4120be659c24e0cc1a0
+Description: 一、解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式 二、状态栏显示 * 1. 状态栏显示大核实时频率 + 整机 CPU 占用率（形如 3468MHz 42%），文字颜色跟随状态栏； * 2. 位置可用面板的「水平 / 垂直偏移」微调，避开其它状态栏插件。
+Name: CPU 温控
+Author: be-huge & doimty & Axs (CPUView)
+X-Merged-Components: com.doimty.insulation (= 1.0.0), com.axs.cpuview (= 1.0.1)
+
 Package: com.tigisoftware.filza64bits
 Architecture: iphoneos-arm64e
 Version: 4.0.1-4~roothide
