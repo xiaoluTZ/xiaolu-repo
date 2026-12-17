@@ -1,16 +1,16 @@
-Origin: xiaoLU
-Label: xiaoLU
+Origin: xiaolu
+Label: xiaolu
 Suite: stable
 Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: xiaoLU
+Description: xiaolu
 Support: https://xiaoluTZ.github.io/xiaolutz.github.io/
 Icon: https://xiaoluTZ.github.io/xiaolutz.github.io/CydiaIcon.png
 MD5Sum:
  9a7b8c7724c01feeab97a1fbf74a724e  25302 Packages
- e3eb49476d379da91718885f100f6192  11152 Packages.gz
+ 599b3b059b098d07e445ccad44e696b1  11152 Packages.gz
 SHA256:
  9fdaa0d0db037f7534d0d0134f0b44fa12b11de94b1bde3fd24468dbbfc2b029  25302 Packages
- 9f9dde0f83a3fe8b0852fef0171063affad29744985c06a65c8693b0c039ec31  11152 Packages.gz
+ 6ca98f64b8cb9ecae9799649c62a8c36ddb24c6679550e20a64690b5e5319c6a  11152 Packages.gz
